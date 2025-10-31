@@ -1,0 +1,333 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "poppins",sans-serif;
+}
+
+body{
+  height: 100vh;
+  background:url("medBG.jpg") no-repeat center center fixed ;
+  background-size: cover;
+
+
+}
+
+body.dark{
+  background-color: black;
+}
+
+nav{
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color:#20d6c0;
+  /* align-items: center; */
+  height: 110px;
+  width: 100%;
+}
+
+nav .navbar{
+  position: relative;
+  height: 100%;
+  width: 100%;
+  background-color:#20d6c0;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav .navbar .logo a{
+  font-size: 40px;
+  font-weight: 500;
+  color: white;
+  text-decoration: none;
+}
+
+
+.navbar .navList{
+  display: flex;
+  align-items: center;
+}
+
+.navbar .navList li{
+  margin: 0 5px;
+  list-style: none;
+}
+
+.navList li a{
+  position: relative;
+  font-size: 20px;
+  font-weight: 400;
+  color: white;
+  padding: 35px;
+  text-decoration: none;
+}
+
+.navList li a::before{
+  content:'';
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(50%);
+  height: 6px;
+  width: 6px;
+  border-radius: 50%;
+  background-color: aliceblue;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.navList li:hover a::before{
+  opacity: 1;
+}
+
+.navbar .darktheme-chatbot{
+  display: flex;
+  align-items: center;
+}
+
+
+.darktheme-chatbot .darktheme,
+.darktheme-chatbot .chatbot{
+  height: 40px;
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  background-color: #464F51;
+  margin: 0 5px;
+}
+
+.darktheme i,
+.chatbot i{
+  position: absolute;
+  color: aliceblue;
+  font-size: 22px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.darktheme i.sun{
+  opacity: 0;
+  pointer-events: none;
+}
+
+.darktheme.active i.sun{
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.darktheme.active i.moon{
+  opacity: 0;
+  pointer-events: none;
+}
+
+.chatbot i.dbot{
+  opacity: 0;
+  pointer-events: none;
+}
+
+.chatbot.active i.dbot{
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.chatbot.active i.lbot{
+  opacity: 0;
+  pointer-events: none;
+}
+
+footer{
+  background-color: #111;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+.footerContainer{
+  width: 100%;
+  padding: 30px 30px 20px;
+}
+
+.socialIcons{
+  display: flex;
+  justify-content: center;
+}
+
+.socialIcons a{
+  text-decoration: none;
+  padding: 10px;
+  margin: 10px;
+  background-color: white;
+  border-radius: 50%;
+}
+
+.socialIcons a i{
+  font-size: 2.5em;
+  color: black;
+  opacity: 0.9;
+}
+
+.socialIcons a:hover{
+  background-color: #111;
+  transition: 0.5s;
+}
+
+.socialIcons a:hover i{
+  color: white;
+  transition: 0.5s;
+}
+
+.footerNav{
+  margin: 30px 0;
+}
+
+.footerNav ul{
+  display: flex;
+  justify-content: center;
+  list-style-type: none;
+}
+
+.footerNav ul li a{
+  color: white;
+  margin: 40px;
+  text-decoration: none;
+  font-size: 1.3em;
+  opacity: 0.7;
+  transition: 0.5s;
+}
+
+.footerNav ul li a:hover{
+  opacity: 1;
+}
+
+.footerBottom{
+  background-color: black;
+  padding: 20px;
+  text-align: center;
+}
+.footerBottom p{
+  color: white;
+}
+
+.designer{
+  opacity: 0.7;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 400;
+  margin: 0px 5px;
+}
+
+body{  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.stats{
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+
+.s{
+  margin: 10px;
+  align-content: space-between;
+}
+
+.mainBody{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+}
+
+.form{
+  background-color: white;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  width: 900px;
+  height: 900px;
+  text-align: center;
+}
+
+.inputs input, .inputs select {
+  width: 100%;
+  padding: 0.7rem;
+  margin: 0.5rem 0;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+}
+
+.outputButtons button {
+  margin: 0.5rem;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #00796b;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.outputButtons button:hover {
+  background-color: #004d40;
+}
+
+.formFoot{
+  margin-top: 50px;
+}
+.counter{
+  justify-content: center;
+  margin-top: 30px;
+  font-size: 1.3rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* @media (max-width: 700px)  {
+  .footerNav ul{
+    flex-direction: column;
+  }
+  .footerNav ul li{
+    width: 100%;
+    text-align: center;
+    margin: 10px;
+  }  
+} */

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="style.css"/>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+</head>
+<body>
+ <header>  
+  <nav>
+    <div class="navbar">
+      <span class="logo"><a href="#">AnKa.MED</a>       
+      </span>
+      <div class="menu">  
+        <ul class="navList">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Service</a></li>
+          <li><a href="#">Set Remiander</a></li>
+        </ul>
+      </div>       
+      <div class="darktheme-chatbot">
+        <div class="darktheme">
+          <i class='bx bx-sun  sun' ></i>
+          <i class='bx bx-moon moon' ></i>
+        </div>
+        <div class="chatbot">
+          <i class='bx bxs-user lbot '></i>
+          <i class='bx bx-user dbot ' ></i>
+        </div>
+      </div>
+    </div>
+  </nav>
+ </header>
+<main>
+  <div class="mainBody">
+    <form class="form">
+      <h1>Check Your prescription</h1>
+      <div class="inputs">
+       <input id="drugName" type="text" placeholder="Enter drug name (e.g.,Aspirin)" required>
+       <input id="dosage" type="number" placeholder="Enter dosage (e.g.,100mg)" required>
+       <input id="age" type="number" placeholder="Enter the Age" min="0" required>
+       <label for="choices">Select Frequency</label>
+      <select id="choices" name="choices">
+        <option value="option1">Once daily</option>
+        <option value="option2">Twice daily</option>
+        <option value="option3">Three times daily</option>
+        <option value="option4">Four times daily</option>
+        <option value="option5">once a week</option>
+      </select>
+      </div>
+      <div class="outputButtons">
+        <button type="button" id="addDrugBtn">Add Drug</button>
+        <button type="submit" id="checkBtn">Check Interactions</button>
+        <div class="counter">
+        <p>Total drugs added: <span id="drugCounter">0</span></p>
+        </div>
+      </div>
+
+
+
+      <div class="formFoot">
+        <h3>Why Choose AnKa.MED</h3>
+        <p>Our advanced system helps you manage your medications safely and effectively, reducing the risk of adverse drug interactions and missed doses.</p>
+        <div class="stats">
+          <div class="s" id="dd">
+            <h2>5K+</h2>
+            <p>Drugs in database</p>
+          </div>
+          <div class="s" id="sup">
+            <h2 >24/7</h2>
+            <p>Support Available</p>
+          </div>
+          <div class="s" id="ac">
+            <h2 >99.9%</h2>
+            <p>Accuracy Rate</p>
+          </div>
+        </div>
+      </div>
+    </form>
+  </div>
+</main>
+<footer>
+  <div class="footerContainer">
+    <div class="socialIcons">
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-google"></i></a>
+      <a href="#"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+    <div class="footerNav">
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Our Team</a></li>
+        <li><a href="#">Terms&Conditions</a></li>
+      </ul>      
+    </div>   
+  </div>
+  <div class="footerBottom">
+      <p>Copyright &copy; 2025 Designed by <span class="designer">Utkarsh</span></p>
+  </div>
+</footer>  
+
+ 
+
+<script src="script.js"></script>  
+</body>
+</html>
