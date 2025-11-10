@@ -1,0 +1,108 @@
+:root {
+  --page-bg: #f6f7f9;
+  --card-bg: #ffffff;
+  --card-width: min(760px, 92%);
+  --card-radius: 8px;
+  --shadow: 0 8px 24px rgba(18, 25, 40, 0.08);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family:  "poppins",sans-serif;
+  background: #20d6c0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.main{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Center the card inside the main page */
+.center-area {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 10px;
+}
+
+/* Content card (the inner rectangle) */
+.card {
+  width: var(--card-width);
+  background: rgb(124, 247, 235);
+  border-radius: var(--card-radius);
+  box-shadow: var(--shadow);
+  padding: 160px 28px 38px; /* top padding large to make room for the overlapping avatar */
+  position: relative;
+  box-sizing: border-box;
+ 
+}
+
+/* Circular image overlapping card's top border */
+.avatar {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: -48px; /* moves the circle above the card */
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 6px solid var(--card-bg); /* small white ring between image and card */
+  background: #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(18, 25, 40, 0.12);
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Example content inside card */
+.card h2 {
+  margin: 0 0 6px 0;
+  text-align: center;
+  font-size: 23.5px;
+}
+
+.card p {
+  margin: 0 0 12px 0;
+  line-height: 1.5;
+  color: #333;
+  text-align: center;
+  font-size: 17.3px;
+}
+
+
+/* Optional: footer text aligned right inside card */
+.card .content-area {
+  height: 160px; /* just to mimic your large content area */
+  border: 2px dashed rgba(0, 0, 0, 0.06);
+  margin-top: 14px;
+  border-radius: 6px;
+  padding: 12px;
+  background-color: antiquewhite;
+}
+
+/* responsive layout */
+@media (max-width: 420px) {
+  .avatar {
+    width: 72px;
+    height: 72px;
+    top: -36px;
+  }
+  .card {
+    padding-top: 56px;
+  }
+}
